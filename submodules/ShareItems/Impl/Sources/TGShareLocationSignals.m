@@ -14,15 +14,15 @@ NSString *const TGShareFoursquareHost = @"foursquare.com";
 NSString *const TGShareFoursquareVenuePath = @"/v";
 
 NSString *const TGShareFoursquareVenueEndpointUrl = @"https://api.foursquare.com/v2/venues/";
-NSString *const TGShareFoursquareClientId = @"REDACTED_FOURSQUARE_CLIENT_ID";
-NSString *const TGShareFoursquareClientSecret = @"REDACTED_FOURSQUARE_CLIENT_SECRET";
+NSString *const TGShareFoursquareClientId = @"";
+NSString *const TGShareFoursquareClientSecret = @"";
 NSString *const TGShareFoursquareVersion = @"20150326";
 NSString *const TGShareFoursquareVenuesCountLimit = @"25";
 NSString *const TGShareFoursquareLocale = @"en";
 NSString *const TGShareFoursquareProvider = @"foursquare";
 
 NSString *const TGShareGoogleShortenerEndpointUrl = @"https://www.googleapis.com/urlshortener/v1/url";
-NSString *const TGShareGoogleAPIKey = @"REDACTED_GOOGLE_API_KEY";
+NSString *const TGShareGoogleAPIKey = @"";
 NSString *const TGShareGoogleMapsShortHost = @"goo.gl";
 NSString *const TGShareGoogleMapsShortPath = @"/maps";
 NSString *const TGShareGoogleMapsHost = @"google.com";
